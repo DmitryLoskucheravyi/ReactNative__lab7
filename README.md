@@ -47,29 +47,31 @@ npx expo start
 
 ## Home Screen
 
-![Home](./screenshots/home.png)
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/b01eebc3-d8a2-466e-87a0-f8c25ac228b2" />
+
 
 ---
 
 ## Cart Screen
 
-![Cart](./screenshots/cart.png)
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/c77c255b-ffe2-4be3-8c7f-dc8f4daf942e" />
+
 
 ---
 
 ## Checkout Screen
 
-![Checkout](./screenshots/checkout.png)
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/e97a94b2-a14b-4afb-a6ab-7cb1402a3005" />
+
 
 ---
 
 ## Orders Screen
 
-![Orders](./screenshots/orders.png)
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/22dec94b-e2dd-443a-be47-7e8dfc2518cd" />
+
 
 ---
-
-# Автор
 
 Лоскучерявий Дмитро Віталійович
 ВТ-24-1
